@@ -4,27 +4,15 @@
 
 TaskFlow, kullanıcıların projelerini oluşturmasını, düzenlemesini ve projelerine bağlı görevleri yönetmesini sağlayan web tabanlı bir proje yönetim uygulamasıdır.
 
-Uygulama, Laravel framework'ü ve MySQL veritabanı kullanılarak geliştirilmiştir.
+Laravel framework'ü ve MySQL veritabanı kullanılarak geliştirilmiştir.
 
 ## Ekran Görüntüleri
 
-### Giriş Yapma
-![Giriş Sayfası](screenshots/login.png)
+![TaskFlow 1](screenshots/1.png)
 
-### Kayıt Olma
-![Kayıt Sayfası](screenshots/register.png)
+![TaskFlow 2](screenshots/2.png)
 
-### Projeler
-![Proje Listesi](screenshots/projects.png)
-
-### Yeni Proje Oluşturma
-![Yeni Proje](screenshots/create-project.png)
-
-### Proje Düzenleme
-![Proje Düzenleme](screenshots/edit-project.png)
-
-### Görev Yönetimi
-![Görev Yönetimi](screenshots/tasks.png)
+![TaskFlow 3](screenshots/3.png)
 
 ## Özellikler
 
