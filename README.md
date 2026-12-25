@@ -8,11 +8,11 @@ Laravel framework'ü ve MySQL veritabanı kullanılarak geliştirilmiştir.
 
 ## Ekran Görüntüleri
 
-![TaskFlow 1](screenshots/1.png)
+![TaskFlow 1](screenshots/1.jpg)
 
-![TaskFlow 2](screenshots/2.png)
+![TaskFlow 2](screenshots/2.jpg)
 
-![TaskFlow 3](screenshots/3.png)
+![TaskFlow 3](screenshots/3.jpg)
 
 ## Özellikler
 
